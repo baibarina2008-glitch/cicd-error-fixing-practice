@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "description": "Практическая работа по CI/CD",
   "scripts": {
-    "test": "echo Tests passed"
+    "test": "echo Tests passed",
+    "build": "echo Build successful"
   }
 }
