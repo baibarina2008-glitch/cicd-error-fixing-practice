@@ -1,0 +1,9 @@
+
+{
+  "name": "cicd-practice",
+  "version": "1.0.0",
+  "description": "Практическая работа по CI/CD",
+  "scripts": {
+    "test": "echo Tests passed"
+  }
+}
